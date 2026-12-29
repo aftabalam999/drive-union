@@ -1,4 +1,4 @@
-package org.navgurukul.driveunion
+package com.driveunion.app
 
 import android.accounts.AccountManager
 import android.app.Activity
@@ -19,9 +19,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.graphics.Color
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.google.android.gms.common.AccountPicker
-import org.navgurukul.driveunion.ui.HomeScreen
-import org.navgurukul.driveunion.ui.MainViewModel
-import org.navgurukul.driveunion.ui.SignInScreen
+import com.driveunion.app.ui.HomeScreen
+import com.driveunion.app.ui.MainViewModel
+import com.driveunion.app.ui.SignInScreen
 
 class MainActivity : ComponentActivity() {
     private val vm: MainViewModel by viewModels()

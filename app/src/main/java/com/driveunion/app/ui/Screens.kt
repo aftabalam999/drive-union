@@ -1,4 +1,4 @@
-package org.navgurukul.driveunion.ui
+package com.driveunion.app.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -57,9 +57,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import org.navgurukul.driveunion.core.Placement
-import org.navgurukul.driveunion.core.formatBytes
-import org.navgurukul.driveunion.data.DriveItem
+import com.driveunion.app.core.Placement
+import com.driveunion.app.core.formatBytes
+import com.driveunion.app.data.DriveItem
 
 @Composable
 fun SignInScreen(message: String?, onSignIn: () -> Unit) {

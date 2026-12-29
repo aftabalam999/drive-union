@@ -1,4 +1,4 @@
-package org.navgurukul.driveunion.core
+package com.driveunion.app.core
 
 /** One Drive account's storage. [limit] is null when Google reports no limit. */
 data class Quota(val email: String, val limit: Long?, val usage: Long) {

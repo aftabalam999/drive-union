@@ -5,10 +5,10 @@ plugins {
 }
 
 android {
-    namespace = "org.navgurukul.driveunion"
+    namespace = "com.driveunion.app"
     compileSdk = 35
     defaultConfig {
-        applicationId = "org.navgurukul.driveunion"
+        applicationId = "com.driveunion.app"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

@@ -18,7 +18,7 @@ In the Google Cloud project:
 1. Enable the **Google Drive API**.
 2. OAuth consent screen: add the scope `https://www.googleapis.com/auth/drive`. While the app is in
    "Testing", add each tester's Gmail address as a test user.
-3. Credentials → Create OAuth client ID → **Android**, package `org.navgurukul.driveunion`, and the
+3. Credentials → Create OAuth client ID → **Android**, package `com.driveunion.app`, and the
    SHA-1 of the key the APK is signed with (`./gradlew signingReport`). One Android client per key:
    debug key, upload key, and the Play app-signing key from Play Console.
 
