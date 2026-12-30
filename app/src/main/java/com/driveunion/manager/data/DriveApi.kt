@@ -1,4 +1,4 @@
-package com.driveunion.app.data
+package com.driveunion.manager.data
 
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
@@ -7,7 +7,7 @@ import okhttp3.RequestBody
 import okhttp3.RequestBody.Companion.toRequestBody
 import okhttp3.Response
 import org.json.JSONObject
-import com.driveunion.app.core.Quota
+import com.driveunion.manager.core.Quota
 import java.io.IOException
 import java.io.InputStream
 import java.net.URLEncoder
