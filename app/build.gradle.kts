@@ -7,14 +7,14 @@ plugins {
 }
 
 android {
-    namespace = "com.driveunion.manager"
+    namespace = "com.driveunion.application"
     compileSdk = 36
     defaultConfig {
-        applicationId = "com.driveunion.manager"
+        applicationId = "com.driveunion.application"
         minSdk = 24
         targetSdk = 36
-        versionCode = 2
-        versionName = "0.1.1"
+        versionCode = 3
+        versionName = "0.1.2"
     }
     // The upload key lives outside git, in release-keys/keystore.properties.
     val keyProps = rootProject.file("release-keys/keystore.properties")

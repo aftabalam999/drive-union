@@ -1,4 +1,4 @@
-package com.driveunion.manager.ui
+package com.driveunion.application.ui
 
 import android.app.Application
 import android.net.Uri
@@ -15,14 +15,14 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import com.driveunion.manager.core.Placement
-import com.driveunion.manager.core.Quota
-import com.driveunion.manager.core.formatBytes
-import com.driveunion.manager.data.AccountStore
-import com.driveunion.manager.data.ConsentRequired
-import com.driveunion.manager.data.DriveApi
-import com.driveunion.manager.data.DriveItem
-import com.driveunion.manager.data.GoogleAuth
+import com.driveunion.application.core.Placement
+import com.driveunion.application.core.Quota
+import com.driveunion.application.core.formatBytes
+import com.driveunion.application.data.AccountStore
+import com.driveunion.application.data.ConsentRequired
+import com.driveunion.application.data.DriveApi
+import com.driveunion.application.data.DriveItem
+import com.driveunion.application.data.GoogleAuth
 
 data class AccountState(val email: String, val quota: Quota? = null, val error: String? = null)
 data class Folder(val account: String, val id: String, val name: String)

@@ -1,4 +1,4 @@
-package com.driveunion.manager.data
+package com.driveunion.application.data
 
 import android.content.Context
 

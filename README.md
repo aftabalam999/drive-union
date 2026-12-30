@@ -22,7 +22,7 @@ In the Google Cloud project:
 1. Enable the **Google Drive API**.
 2. OAuth consent screen: add the scope `https://www.googleapis.com/auth/drive`. While the app is in
    "Testing", add each tester's Gmail address as a test user.
-3. Credentials → Create OAuth client ID → **Android**, package `com.driveunion.manager`, and the
+3. Credentials → Create OAuth client ID → **Android**, package `com.driveunion.application`, and the
    SHA-1 of the key the APK is signed with (`./gradlew signingReport`). One Android client per key:
    debug key, upload key, and the Play app-signing key from Play Console.
 
@@ -46,12 +46,12 @@ Needs Android platform-tools (`adb`) and USB debugging turned on in the phone's 
 
     adb devices                                  # the phone must show as "device"
     adb install -r downloads/drive-union.apk     # the signed build from this repo
-    adb shell monkey -p com.driveunion.manager 1 # open the app
+    adb shell monkey -p com.driveunion.application 1 # open the app
     adb logcat -d -t 500 | grep -i -E "driveunion|AndroidRuntime|GoogleAuth"
 
 To check by hand: sign in, add a second account, combined storage total, file list, search,
 upload of a small file (lands in the primary account), new folder, move to trash.
-Not yet verified on a real device as of 0.1.1.
+Not yet verified on a real device as of 0.1.2.
 
 To rebuild a signed APK, unzip the private key file into `release-keys/` (never commit it);
 without it `./gradlew assembleDebug` still works, but its fingerprint differs from the one

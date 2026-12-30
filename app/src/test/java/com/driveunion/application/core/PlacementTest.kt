@@ -1,4 +1,4 @@
-package com.driveunion.manager.core
+package com.driveunion.application.core
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
