@@ -2,6 +2,10 @@
 
 An Android app that joins several Google Drive accounts into one view.
 
+**[Download the app (APK)](https://github.com/aftabalam999/drive-union/raw/main/downloads/drive-union.apk)** · [Privacy policy](store/privacy-policy.md)
+
+To install: open the downloaded file on an Android phone and allow installing from this source. At sign-in Google shows "Google hasn't verified this app": tap Advanced, then continue.
+
 - Sign in with a primary Google account, then add more with "Add another Google account".
 - The home screen shows the combined storage (3 free accounts = 45 GB) and each account's share.
 - An upload goes to the first account, primary first, that has room for the file; a nearly full
