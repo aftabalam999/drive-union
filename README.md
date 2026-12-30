@@ -39,3 +39,20 @@ Nothing is pasted into the code: Google matches the app by package name and SHA-
 - Uploads run while the app is open (no background upload yet).
 - Files open in the Drive app or browser; there is no in-app download or move between accounts yet.
 - "Shared with me" files are not listed.
+
+## Testing on a phone over USB
+
+Needs Android platform-tools (`adb`) and USB debugging turned on in the phone's developer options.
+
+    adb devices                                  # the phone must show as "device"
+    adb install -r downloads/drive-union.apk     # the signed build from this repo
+    adb shell monkey -p com.driveunion.manager 1 # open the app
+    adb logcat -d -t 500 | grep -i -E "driveunion|AndroidRuntime|GoogleAuth"
+
+To check by hand: sign in, add a second account, combined storage total, file list, search,
+upload of a small file (lands in the primary account), new folder, move to trash.
+Not yet verified on a real device as of 0.1.1.
+
+To rebuild a signed APK, unzip the private key file into `release-keys/` (never commit it);
+without it `./gradlew assembleDebug` still works, but its fingerprint differs from the one
+registered in Google Cloud, so sign-in will fail.
